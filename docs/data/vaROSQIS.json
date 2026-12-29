@@ -218912,6 +218912,544 @@
           "minigames_total_score": 338
         }
       }
+    },
+    {
+      "timestamp": "2026-12-29T08:19:24.025502Z",
+      "skills": {
+        "Overall": {
+          "rank": 238039,
+          "level": 2200,
+          "experience": 201467381
+        },
+        "Attack": {
+          "rank": 646739,
+          "level": 95,
+          "experience": 9350134
+        },
+        "Defence": {
+          "rank": 382660,
+          "level": 99,
+          "experience": 13210199
+        },
+        "Strength": {
+          "rank": 640388,
+          "level": 99,
+          "experience": 13321070
+        },
+        "Hitpoints": {
+          "rank": 374086,
+          "level": 99,
+          "experience": 24133176
+        },
+        "Ranged": {
+          "rank": 294876,
+          "level": 99,
+          "experience": 23795773
+        },
+        "Prayer": {
+          "rank": 383338,
+          "level": 88,
+          "experience": 4775358
+        },
+        "Magic": {
+          "rank": 435658,
+          "level": 99,
+          "experience": 14089751
+        },
+        "Cooking": {
+          "rank": 429635,
+          "level": 99,
+          "experience": 13042808
+        },
+        "Woodcutting": {
+          "rank": 394162,
+          "level": 93,
+          "experience": 7268633
+        },
+        "Fletching": {
+          "rank": 618705,
+          "level": 87,
+          "experience": 4087682
+        },
+        "Fishing": {
+          "rank": 418568,
+          "level": 90,
+          "experience": 5439455
+        },
+        "Firemaking": {
+          "rank": 692312,
+          "level": 90,
+          "experience": 5351118
+        },
+        "Crafting": {
+          "rank": 535148,
+          "level": 86,
+          "experience": 3629495
+        },
+        "Smithing": {
+          "rank": 309088,
+          "level": 89,
+          "experience": 4844770
+        },
+        "Mining": {
+          "rank": 527757,
+          "level": 86,
+          "experience": 3724438
+        },
+        "Herblore": {
+          "rank": 388667,
+          "level": 88,
+          "experience": 4460625
+        },
+        "Agility": {
+          "rank": 321182,
+          "level": 86,
+          "experience": 3629190
+        },
+        "Thieving": {
+          "rank": 424282,
+          "level": 87,
+          "experience": 4112617
+        },
+        "Slayer": {
+          "rank": 279487,
+          "level": 98,
+          "experience": 12421894
+        },
+        "Farming": {
+          "rank": 433898,
+          "level": 96,
+          "experience": 10403041
+        },
+        "Runecraft": {
+          "rank": 299742,
+          "level": 85,
+          "experience": 3552614
+        },
+        "Hunter": {
+          "rank": 378208,
+          "level": 86,
+          "experience": 3604926
+        },
+        "Construction": {
+          "rank": 310234,
+          "level": 86,
+          "experience": 3672580
+        },
+        "Sailing": {
+          "rank": 166692,
+          "level": 90,
+          "experience": 5546034
+        }
+      },
+      "minigames": {
+        "BH1": {
+          "rank": -1,
+          "score": 0
+        },
+        "BH2": {
+          "rank": -1,
+          "score": 0
+        },
+        "BH3": {
+          "rank": -1,
+          "score": 0
+        },
+        "BH4": {
+          "rank": -1,
+          "score": 0
+        },
+        "BH5": {
+          "rank": -1,
+          "score": 0
+        },
+        "BH6": {
+          "rank": -1,
+          "score": 0
+        },
+        "BH7": {
+          "rank": -1,
+          "score": 0
+        },
+        "Clue Scrolls (all)": {
+          "rank": 72528,
+          "score": 952
+        },
+        "Clue Scrolls (beginner)": {
+          "rank": 103094,
+          "score": 100
+        },
+        "Clue Scrolls (easy)": {
+          "rank": 68362,
+          "score": 171
+        },
+        "Clue Scrolls (medium)": {
+          "rank": 151506,
+          "score": 145
+        },
+        "Clue Scrolls (hard)": {
+          "rank": 39949,
+          "score": 410
+        },
+        "Clue Scrolls (elite)": {
+          "rank": 107893,
+          "score": 59
+        },
+        "Clue Scrolls (master)": {
+          "rank": 60910,
+          "score": 67
+        },
+        "LMS - Rank": {
+          "rank": 429413,
+          "score": 506
+        },
+        "PVPARENA": {
+          "rank": -1,
+          "score": 2034
+        },
+        "Soul Wars Zeal": {
+          "rank": -1,
+          "score": 0
+        },
+        "Rifts closed": {
+          "rank": 327773,
+          "score": 176
+        },
+        "Colosseum Glory": {
+          "rank": 94915,
+          "score": 32209
+        },
+        "Collections Logged": {
+          "rank": 53755,
+          "score": 709
+        },
+        "Abyssal Sire": {
+          "rank": 366818,
+          "score": 20
+        },
+        "Alchemical Hydra": {
+          "rank": 249104,
+          "score": 163
+        },
+        "Amoxliatl": {
+          "rank": 160013,
+          "score": 41
+        },
+        "Araxxor": {
+          "rank": 57123,
+          "score": 1000
+        },
+        "Artio": {
+          "rank": -1,
+          "score": 1
+        },
+        "Barrows": {
+          "rank": 517366,
+          "score": 124
+        },
+        "Brutus": {
+          "rank": 595192,
+          "score": 20
+        },
+        "Bryophyta": {
+          "rank": -1,
+          "score": 2
+        },
+        "Callisto": {
+          "rank": 197948,
+          "score": 50
+        },
+        "Calvarion": {
+          "rank": 232344,
+          "score": 30
+        },
+        "Cerberus": {
+          "rank": 143540,
+          "score": 666
+        },
+        "Chambers of Xeric": {
+          "rank": 193862,
+          "score": 78
+        },
+        "Chambers of Xeric - Challenge Mode": {
+          "rank": -1,
+          "score": 0
+        },
+        "Chaos Elemental": {
+          "rank": 257314,
+          "score": 16
+        },
+        "Chaos Fanatic": {
+          "rank": 241155,
+          "score": 26
+        },
+        "Commander Zilyana": {
+          "rank": 221153,
+          "score": 56
+        },
+        "Corporeal Beast": {
+          "rank": 225084,
+          "score": 12
+        },
+        "Crazy Archaeologist": {
+          "rank": 468653,
+          "score": 25
+        },
+        "Dagannoth Prime": {
+          "rank": 314645,
+          "score": 67
+        },
+        "Dagannoth Rex": {
+          "rank": 230822,
+          "score": 241
+        },
+        "Dagannoth Supreme": {
+          "rank": 350555,
+          "score": 48
+        },
+        "Deranged Archaeologist": {
+          "rank": 296620,
+          "score": 25
+        },
+        "Doom of Mokhaiotl": {
+          "rank": -1,
+          "score": 0
+        },
+        "Duke Sucellus": {
+          "rank": 252619,
+          "score": 18
+        },
+        "General Graardor": {
+          "rank": 353652,
+          "score": 64
+        },
+        "Giant Mole": {
+          "rank": 544270,
+          "score": 25
+        },
+        "Grotesque Guardians": {
+          "rank": 150417,
+          "score": 201
+        },
+        "Hespori": {
+          "rank": 420750,
+          "score": 34
+        },
+        "Kalphite Queen": {
+          "rank": 303071,
+          "score": 25
+        },
+        "King Black Dragon": {
+          "rank": 307596,
+          "score": 117
+        },
+        "Kraken": {
+          "rank": 200456,
+          "score": 1617
+        },
+        "Kree'Arra": {
+          "rank": 178679,
+          "score": 50
+        },
+        "K'ril Tsutsaroth": {
+          "rank": 19530,
+          "score": 666
+        },
+        "Lunar Chests": {
+          "rank": 242170,
+          "score": 100
+        },
+        "Mad Angel": {
+          "rank": 109128,
+          "score": 50
+        },
+        "Maggot King": {
+          "rank": -1,
+          "score": 0
+        },
+        "Mimic": {
+          "rank": 100017,
+          "score": 4
+        },
+        "Nex": {
+          "rank": -1,
+          "score": 0
+        },
+        "Nightmare": {
+          "rank": -1,
+          "score": 0
+        },
+        "Phosani's Nightmare": {
+          "rank": -1,
+          "score": 0
+        },
+        "Obor": {
+          "rank": -1,
+          "score": 2
+        },
+        "Phantom Muspah": {
+          "rank": 112878,
+          "score": 175
+        },
+        "Sarachnis": {
+          "rank": 427921,
+          "score": 25
+        },
+        "Scorpia": {
+          "rank": 280387,
+          "score": 10
+        },
+        "Scurrius": {
+          "rank": 578754,
+          "score": 10
+        },
+        "Shellbane Gryphon": {
+          "rank": 76627,
+          "score": 200
+        },
+        "Skotizo": {
+          "rank": 210135,
+          "score": 32
+        },
+        "Sol Heredit": {
+          "rank": -1,
+          "score": 1
+        },
+        "Spindel": {
+          "rank": 164832,
+          "score": 21
+        },
+        "Tempoross": {
+          "rank": 808203,
+          "score": 30
+        },
+        "The Gauntlet": {
+          "rank": 207315,
+          "score": 21
+        },
+        "The Corrupted Gauntlet": {
+          "rank": 376554,
+          "score": 6
+        },
+        "The Hueycoatl": {
+          "rank": 181170,
+          "score": 50
+        },
+        "The Leviathan": {
+          "rank": -1,
+          "score": 1
+        },
+        "The Royal Titans": {
+          "rank": 125575,
+          "score": 263
+        },
+        "The Whisperer": {
+          "rank": -1,
+          "score": 1
+        },
+        "Theatre of Blood": {
+          "rank": -1,
+          "score": 0
+        },
+        "Theatre of Blood - Hard Mode": {
+          "rank": -1,
+          "score": 0
+        },
+        "The Fractured Archive": {
+          "rank": -1,
+          "score": 0
+        },
+        "Thermonuclear Smoke Devil": {
+          "rank": 97802,
+          "score": 846
+        },
+        "Tombs of Amascut": {
+          "rank": 201922,
+          "score": 33
+        },
+        "Tombs of Amascut - Expert Mode": {
+          "rank": 204481,
+          "score": 14
+        },
+        "TzKal-Zuk": {
+          "rank": -1,
+          "score": 0
+        },
+        "TzTok-Jad": {
+          "rank": 154114,
+          "score": 10
+        },
+        "Vardorvis": {
+          "rank": 158579,
+          "score": 52
+        },
+        "Venenatis": {
+          "rank": 271447,
+          "score": 8
+        },
+        "Vet'ion": {
+          "rank": 286427,
+          "score": 6
+        },
+        "Vorkath": {
+          "rank": 698253,
+          "score": 50
+        },
+        "Wintertodt": {
+          "rank": 968559,
+          "score": 107
+        },
+        "Yama": {
+          "rank": 126764,
+          "score": 101
+        },
+        "Zalcano": {
+          "rank": 318926,
+          "score": 25
+        },
+        "Zulrah": {
+          "rank": 395782,
+          "score": 162
+        }
+      },
+      "custom_categories": {
+        "Combat": {
+          "skills_total_xp": 102675461,
+          "minigames_total_score": 0
+        },
+        "Gathering": {
+          "skills_total_xp": 30440493,
+          "minigames_total_score": 0
+        },
+        "Production": {
+          "skills_total_xp": 33617994,
+          "minigames_total_score": 0
+        },
+        "Utility": {
+          "skills_total_xp": 34733433,
+          "minigames_total_score": 0
+        },
+        "Bosses": {
+          "skills_total_xp": 0,
+          "minigames_total_score": 7657
+        },
+        "Raids": {
+          "skills_total_xp": 0,
+          "minigames_total_score": 125
+        },
+        "Clues": {
+          "skills_total_xp": 0,
+          "minigames_total_score": 1904
+        },
+        "Others": {
+          "skills_total_xp": 0,
+          "minigames_total_score": 35458
+        },
+        "Minigames": {
+          "skills_total_xp": 0,
+          "minigames_total_score": 338
+        }
+      }
     }
   ]
 }
